@@ -22,6 +22,7 @@ Please care for the filenames. The 2-letter-abbreviation ([Alpha-2 codes](https:
 - de: German
 - es: Spanisn
 - fr: French
+- zh: Chinese
 
 1. create files with appropriate names and commit these into the appropriate sub-directory of the "raw" directory
 2. convert to pdf and store them in the appropriate sub-directory of the "docs" directory
