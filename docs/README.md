@@ -14,5 +14,6 @@ This directory contains _only_ released versions of the various documents of thi
 - [Examination Rules Portuguese](examination_rules/examination-rules-pt.pdf)
 - [Examination Rules Chinese](examination_rules/examination-rules-zh.pdf)
 
+---
 
-
+[About iSAQB](https://www.isaqb.org/about/) · [Imprint](https://www.isaqb.org/imprint/) · [Privacy policy](https://www.isaqb.org/privacy-policy/)
